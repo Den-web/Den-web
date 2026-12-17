@@ -1,7 +1,7 @@
 ## Hi, I'm Denys Kirev 👋
 
 **Full-Stack Developer · AI systems · Founder of OrchestrAI**  
-`React` · `TypeScript` · `Python` · `LLM agents & evals`
+React · TypeScript · Python · LLM agents & evals
 
 8+ years building web products — admin systems, SaaS, dashboards and data-heavy UIs.
 Since 2024 I've been building **OrchestrAI**, an AI SaaS that turns Instagram DMs into structured orders.
