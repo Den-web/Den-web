@@ -1,71 +1,54 @@
 ## Hi, I'm Denys Kirev 👋
 
-**Full-Stack Developer · AI-augmented workflows**
+**Full-Stack Developer · AI systems · Founder of OrchestrAI**
 
-2+ years shipping production SaaS (OrchestrAI) · 4+ years outsourcing (delivery, fintech, cybersecurity)
+8+ years building web products — admin systems, SaaS, dashboards and data-heavy UIs.
+Since 2024 I've been building **OrchestrAI**, an AI SaaS that turns Instagram DMs into structured orders.
 
-📍 Rijeka, Croatia · 🇺🇦 Ukrainian · valid work permit (Croatia) · 📧 kirevden@gmail.com
+📍 Rijeka, Croatia · 🇺🇦 Ukrainian · work permit (Croatia) · open to remote or hybrid (EU)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-denys--kirev-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/denys-kirev/)
-[![Site](https://img.shields.io/badge/Site-den--web.github.io-24292f?style=flat)](https://den-web.github.io)
+[![CV](https://img.shields.io/badge/CV-online%20%2B%20PDF-db2777?style=flat)](https://code-loom-blog-io.vercel.app/cv)
 [![Blog](https://img.shields.io/badge/Blog-Code%20Loom-000?style=flat)](https://code-loom-blog-io.vercel.app)
-[![Code Loom repo](https://img.shields.io/badge/Code%20Loom-source-24292f?style=flat&logo=github)](https://github.com/Den-web/CodeLoomBlog.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-denys--kirev-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/denys-kirev/)
+[![Email](https://img.shields.io/badge/Email-kirevden%40gmail.com-24292f?style=flat&logo=gmail&logoColor=white)](mailto:kirevden@gmail.com)
 
 ---
 
-### 🔭 Currently
+### 🔭 Now
 
-**Founder & Lead Software Engineer @ OrchestrAI** — AI SaaS: Instagram DMs → structured orders for e-commerce and creator-commerce teams.
+**Founder & Lead Software Engineer @ OrchestrAI** (since 2024) — multi-tenant AI SaaS for
+e-commerce teams: LLM extraction pipelines, human-in-the-loop approvals, Instagram integration.
+`Next.js` · `TypeScript` · `Node.js` · `Turborepo` · `Prisma` · `PostgreSQL` · `Stripe` · `Docker`
 
-`Next.js` · `TypeScript` · `Node.js` · `Turborepo` · `Prisma` · `PostgreSQL` · `LLM pipelines` · `Stripe` · `Clerk` · `Docker`
+**Volunteer mentor @ [Team Challenge](https://teamchallenge.io)** — junior and trainee teams.
 
-**Volunteer @ [Team Challenge](https://teamchallenge.io)** — mentor for junior/trainee teams; frontend & PM on an [e-commerce pet project](https://teamchallenge.io/team/2567).
+### 💼 Experience
 
----
-
-### 💼 Background
-
-- **DataArt** (Nov 2020 – Feb 2025) — Senior Software Developer · enterprise delivery CMS, Americas logistics (Comexpress), US fintech analytics (Bluefoot) · React, Node.js BFF, FastAPI, D3.js
-- **FS Group** (May 2018 – Nov 2020) — cybersecurity · React admin + Python (Flask)
-- **Uni Agency / Unilimes** (May 2017 – May 2018) — 3D/VR web & mobile · Three.js, WebGL, React
-
-**Domains:** AI SaaS, e-commerce, enterprise SaaS, logistics & delivery, fintech, cybersecurity, admin/CMS, data visualization, 3D/WebGL.
-
----
+| Years       | Company              | Role and focus                                                  |
+| ----------- | -------------------- | --------------------------------------------------------------- |
+| 2024 – now  | OrchestrAI           | Founder · AI SaaS, full-stack ownership                         |
+| 2020 – 2025 | DataArt (4+ years)   | Senior Software Developer · delivery CMS, logistics, US fintech |
+| 2018 – 2020 | FS Group (2.5 years) | Software Developer · cybersecurity product, React + Python      |
+| 2017 – 2018 | Uni Agency (1 year)  | Software Developer · 3D/WebGL web and mobile                    |
 
 ### 🛠 Stack
 
-**Frontend:** React, Next.js, TypeScript, Redux Toolkit, RTK Query, Three.js, D3.js  
-**Backend:** Node.js, Express, Python (FastAPI, Flask), GraphQL, REST, BFF patterns  
-**AI:** LLM integrations, structured-output workflows · Cursor, Claude Code, ChatGPT  
-**Data & infra:** PostgreSQL, Prisma, Docker, AWS, CI/CD, Sentry, PostHog
-
----
+**Frontend:** React, Next.js, TypeScript, Redux Toolkit, D3.js, Three.js  
+**Backend:** Node.js, Python (FastAPI, Flask), PostgreSQL, Prisma, REST, GraphQL  
+**AI:** LLM pipelines, structured outputs, human-in-the-loop workflows  
+**Delivery:** Docker, AWS, CI/CD, Vercel, Sentry, PostHog
 
 ### ✍️ Writing
 
-LinkedIn — 3.6k+ followers · technical articles & posts on Next.js, React ecosystem, and AI tooling for front-end  
-→ [Profile](https://www.linkedin.com/in/denys-kirev/) · [Top posts](https://www.linkedin.com/in/denys-kirev/recent-activity/all/)
+[**Code Loom**](https://code-loom-blog-io.vercel.app) — architecture, full-stack delivery and AI in production,
+including the build-in-public series on OrchestrAI.
+On [LinkedIn](https://www.linkedin.com/in/denys-kirev/) — 3.6k+ followers, posts on Next.js, React and AI tooling.
 
-[Code Loom Blog](http://code-loom-blog-io.vercel.app) — architecture, full-stack, AI-augmented delivery.
+### 📌 Featured
 
----
-
-### 📌 Pinned (рекомендация)
-
-1. **[CodeLoomBlog.io](https://github.com/Den-web/CodeLoomBlog.io)** — blog (Next.js, Contentlayer, MDX)
-2. **OrchestrAI / Adminly** — when public
-3. Strong Next.js / full-stack pet project
-4. [den-web.github.io](https://github.com/Den-web/den-web.github.io) — landing (старый сайт в `archive/2019-portfolio`)
+- [**CodeLoomBlog.io**](https://github.com/Den-web/CodeLoomBlog.io) — this blog and CV: Next.js, MDX, SEO, CI-built PDF
+- [**demo-shop**](https://github.com/Den-web/demo-shop) — Next.js 14 e-commerce demo ([live](https://demo-shop-nu-three.vercel.app))
 
 ---
 
-### 🤝 Open to
-
-Full-stack / senior frontend · product teams · remote or hybrid (EU) · SaaS, AI features, complex admin systems.
-
----
-
-### ⚡ Fun fact
-
-10 years as a firefighter team lead before software — calm under pressure, ownership mindset.
+Before software: 10 years as a firefighter team lead — calm under pressure, ownership mindset.
