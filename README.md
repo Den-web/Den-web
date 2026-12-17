@@ -1,11 +1,13 @@
 ## Hi, I'm Denys Kirev 👋
 
-**Full-Stack Developer · AI systems · Founder of OrchestrAI**
+**Full-Stack Developer · AI systems · Founder of OrchestrAI**  
+React · TypeScript · Python · LLM agents & evals
 
 8+ years building web products — admin systems, SaaS, dashboards and data-heavy UIs.
 Since 2024 I've been building **OrchestrAI**, an AI SaaS that turns Instagram DMs into structured orders.
+I take LLM features from demo to production inside real businesses.
 
-📍 Rijeka, Croatia · 🇺🇦 Ukrainian · work permit (Croatia) · open to remote or hybrid (EU)
+📍 Rijeka, Croatia · 🇺🇦 Ukrainian · work permit (Croatia) · open to **Forward Deployed Engineer (AI)**, AI Engineer and senior full-stack roles, remote or hybrid (EU)
 
 [![CV](https://img.shields.io/badge/CV-online%20%2B%20PDF-db2777?style=flat)](https://code-loom-blog-io.vercel.app/cv)
 [![Blog](https://img.shields.io/badge/Blog-Code%20Loom-000?style=flat)](https://code-loom-blog-io.vercel.app)
@@ -34,8 +36,8 @@ e-commerce teams: LLM extraction pipelines, human-in-the-loop approvals, Instagr
 ### 🛠 Stack
 
 **Frontend:** React, Next.js, TypeScript, Redux Toolkit, D3.js, Three.js  
-**Backend:** Node.js, Python (FastAPI, Flask), PostgreSQL, Prisma, REST, GraphQL  
-**AI:** LLM pipelines, structured outputs, human-in-the-loop workflows  
+**Backend:** Python (FastAPI, Flask), Node.js, PostgreSQL, Prisma, REST, GraphQL  
+**AI:** LLM extraction pipelines, structured outputs, human-in-the-loop workflows, agents and evals  
 **Delivery:** Docker, AWS, CI/CD, Vercel, Sentry, PostHog
 
 ### ✍️ Writing
